@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:ffffff,100:d0d7de&text=Hey,%20I'm%20btnekd&fontColor=24292f&fontSize=46&fontAlignY=36&desc=Python%20Backend%20Developer&descAlignY=58&descSize=18" alt="Hey, I'm btnekd — Python Backend Developer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=ffffff&text=Hey,%20I'm%20btnekd&fontColor=24292f&fontSize=46&fontAlignY=36&desc=Python%20Backend%20Developer&descAlignY=58&descSize=18" alt="Hey, I'm btnekd — Python Backend Developer" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://t.me/Nwplllll"><img src="https://img.shields.io/badge/Telegram-@Nwplllll-ffffff?style=for-the-badge&logo=telegram&logoColor=26A5E4&labelColor=24292f" alt="Telegram"></a>
-  <img src="https://komarev.com/ghpvc/?username=btnekd-ux&label=Profile%20views&color=ffffff&labelColor=24292f&style=for-the-badge" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=btnekd-ux&label=Profile%20views&color=6e7781&labelColor=24292f&style=for-the-badge" alt="Profile views">
 </p>
 
 ---
@@ -30,8 +30,8 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,linux,git&theme=dark"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,linux,git&theme=light" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Git"></picture><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,vite,html,css,pycharm&theme=dark"><img src="https://skillicons.dev/icons?i=react,ts,vite,html,css,pycharm&theme=light" alt="React, TypeScript, Vite, HTML, CSS, PyCharm"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cpostgres%2Cdocker%2Clinux%2Cgit&theme=dark"><img src="https://skillicons.dev/icons?i=python%2Cfastapi%2Cpostgres%2Cdocker%2Clinux%2Cgit&theme=light" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Git"></picture><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cvite%2Chtml%2Ccss%2Cpycharm&theme=dark"><img src="https://skillicons.dev/icons?i=react%2Cts%2Cvite%2Chtml%2Ccss%2Cpycharm&theme=light" alt="React, TypeScript, Vite, HTML, CSS, PyCharm"></picture>
 </p>
 
 <p align="center">
@@ -46,5 +46,5 @@
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:d0d7de,100:ffffff" alt="" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=ffffff" alt="" width="100%">
 </p>
