@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=180&color=ffffff&text=Hey,%20I'm%20btnekd&fontColor=24292f&fontSize=46&fontAlignY=40&desc=Python%20Backend%20Developer&descAlignY=66&descSize=18" alt="Hey, I'm btnekd — Python Backend Developer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=wave&height=280&color=ffffff&text=Hey,%20I'm%20btnekd&fontColor=24292f&fontSize=46&fontAlignY=22&desc=Python%20Backend%20Developer&descAlignY=36&descSize=18" alt="Hey, I'm btnekd — Python Backend Developer" width="100%">
 </p>
 
 <p align="center">
@@ -42,4 +42,9 @@
   <img src="https://img.shields.io/badge/Uvicorn-ffffff?style=flat-square&logo=gunicorn&logoColor=24292f&labelColor=ffffff" alt="Uvicorn">
   <img src="https://img.shields.io/badge/Ant%20Design-ffffff?style=flat-square&logo=antdesign&logoColor=24292f&labelColor=ffffff" alt="Ant Design">
   <img src="https://img.shields.io/badge/TanStack%20Query-ffffff?style=flat-square&logo=reactquery&logoColor=24292f&labelColor=ffffff" alt="TanStack Query">
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&height=120&section=footer&color=ffffff" alt="" width="100%">
 </p>
